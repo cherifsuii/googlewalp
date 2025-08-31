@@ -1,0 +1,5 @@
+{
+  "name": "AI Football Wallpaper Generator",
+  "description": "An application that generates unique and stylish wallpapers for your favorite football club, customized for your screen resolution. Powered by Google Gemini.",
+  "requestFramePermissions": []
+}
